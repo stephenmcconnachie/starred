@@ -166,7 +166,7 @@
 - [brexhq/CrabTrap](https://github.com/brexhq/CrabTrap) - An LLM-as-a-judge HTTP proxy to secure agents in production
 - [simonw/rodney](https://github.com/simonw/rodney) - CLI tool for interacting with the web
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
-- [multica-ai/multica](https://github.com/multica-ai/multica) - Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
+- [multica-ai/multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 - [filebrowser/filebrowser](https://github.com/filebrowser/filebrowser) - File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files.
 - [paradigmxyz/iron-proxy](https://github.com/paradigmxyz/iron-proxy) - An egress firewall for untrusted workloads.
 - [infiniflow/ragflow](https://github.com/infiniflow/ragflow) - RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
@@ -359,7 +359,7 @@
 - [EIDR-ID/reshuffle-prod-runtime](https://github.com/EIDR-ID/reshuffle-prod-runtime) - Reshuffle Enterprise Production-Only (no studio sync) Runtime Environment
 - [greenstick/interactor](https://github.com/greenstick/interactor) - Front-End Code for Tracking Interactions and Conversions on Websites.
 - [phivk/nonlinearvideo](https://github.com/phivk/nonlinearvideo) - Non-Linear Video in HTML5 Workshop
-- [cpietsch/vikus-viewer](https://github.com/cpietsch/vikus-viewer) - Explore cultural collections along time, texture and themes
+- [vikusviewer/vikus-viewer](https://github.com/vikusviewer/vikus-viewer) - Explore cultural collections along time, texture and themes
 - [SatadruBhattacharjee/react-tv-epg](https://github.com/SatadruBhattacharjee/react-tv-epg) - A HTML5 Canvas based EPG(TV Guide) React Component for TV and Set-top box
 - [TheScienceMuseum/entities-search-engine](https://github.com/TheScienceMuseum/entities-search-engine) - Scripts and microservice to feed an ElasticSearch with Wikidata and Inventaire entities, and keep those up-to-date
 - [europeana/media-player](https://github.com/europeana/media-player) - Media player developed under the Europeana Media Generic Services Project
@@ -448,7 +448,7 @@
 - [leandromoreira/digital_video_introduction](https://github.com/leandromoreira/digital_video_introduction) - A hands-on introduction to video technology: image, video, codec (av1, vp9, h265) and more (ffmpeg encoding). Translations: 🇺🇸 🇨🇳 🇯🇵 🇮🇹 🇰🇷 🇷🇺 🇧🇷 🇪🇸
 - [GLAM-Workbench/facial-detection](https://github.com/GLAM-Workbench/facial-detection) - 
 - [shawngraham/Identifying-Similar-Images-with-TensorFlow-notebooks](https://github.com/shawngraham/Identifying-Similar-Images-with-TensorFlow-notebooks) - 
-- [cpietsch/vikus-viewer-script](https://github.com/cpietsch/vikus-viewer-script) - Scripts to generate sprite sheets and textures for VIKUS Viewer
+- [vikusviewer/vikus-viewer-script](https://github.com/vikusviewer/vikus-viewer-script) - Scripts to generate sprite sheets and textures for VIKUS Viewer
 - [TheScienceMuseum/heritage-connector](https://github.com/TheScienceMuseum/heritage-connector) - Heritage Connector: Transforming text into data to extract meaning and make connections
 
 ## Kotlin 
@@ -623,7 +623,7 @@
 - [adefossez/demucs](https://github.com/adefossez/demucs) - Code for the paper Hybrid Spectrogram and Waveform Source Separation
 - [kennethreitz/mcp-applemusic](https://github.com/kennethreitz/mcp-applemusic) - An experimental MCP server for controlling Apple Music.
 - [microsoft/CUAWright](https://github.com/microsoft/CUAWright) - A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks
-- [Osmantic/ODS](https://github.com/Osmantic/ODS) - ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
+- [Osmantic/ODS](https://github.com/Osmantic/ODS) - Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows
 - [z-lab/dflash](https://github.com/z-lab/dflash) - DFlash: Block Diffusion for Flash Speculative Decoding
 - [mpryor/nothing-less](https://github.com/mpryor/nothing-less) - A TUI pager with advanced support for tabular data, inferring/swapping delimiters, and real-time event parsing.
 - [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
@@ -1094,6 +1094,7 @@
 
 ## Rust 
 
+- [morajabi/poo](https://github.com/morajabi/poo) - 💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.
 - [anomalyco/deadbolt](https://github.com/anomalyco/deadbolt) - 
 - [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions.
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
@@ -1341,7 +1342,7 @@
 - [BlackHatDevX/openspot-music-app](https://github.com/BlackHatDevX/openspot-music-app) - OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intuitive UI built for a seamless experience, it supports Android
 - [HelloCSV/HelloCSV](https://github.com/HelloCSV/HelloCSV) - https://hellocsv.github.io/HelloCSV/
 - [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) - Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
-- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Modern networking and security platform providing secure access and connectivity to apps, infrastructure, and AI workloads. Connect and protect your users.
+- [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) - An open-source AI agent that brings the power of Gemini directly into your terminal.
 - [freeman-jiang/beatsync](https://github.com/freeman-jiang/beatsync) - 🔊 High-precision web player for multi-device audio playback and spatial audio.
