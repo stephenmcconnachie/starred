@@ -465,7 +465,7 @@
 ## ai-agents 
 
 - [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-- [novaspivack/eos](https://github.com/novaspivack/eos) - EOS is the agentic nervous system — a breakthrough cross-platform, Git-native coordination layer for AI agents & swarms across chats, IDEs & repos. Zero collisions for Claude Code, Codex, Cursor, Anti
+- [swarmcns/swarmcns](https://github.com/swarmcns/swarmcns) - SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.
 - [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions.
 - [mainplane-ai/mainplane](https://github.com/mainplane-ai/mainplane) - Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.
 - [zvec-ai/zvec-grep](https://github.com/zvec-ai/zvec-grep) - Local-first search across your workspace, built for humans and AI agents.
@@ -786,7 +786,7 @@
 
 ## claude-code 
 
-- [novaspivack/eos](https://github.com/novaspivack/eos) - EOS is the agentic nervous system — a breakthrough cross-platform, Git-native coordination layer for AI agents & swarms across chats, IDEs & repos. Zero collisions for Claude Code, Codex, Cursor, Anti
+- [swarmcns/swarmcns](https://github.com/swarmcns/swarmcns) - SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.
 - [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions.
 - [mainplane-ai/mainplane](https://github.com/mainplane-ai/mainplane) - Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.
 - [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) - Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.
@@ -1900,7 +1900,7 @@
 
 ## mcp 
 
-- [novaspivack/eos](https://github.com/novaspivack/eos) - EOS is the agentic nervous system — a breakthrough cross-platform, Git-native coordination layer for AI agents & swarms across chats, IDEs & repos. Zero collisions for Claude Code, Codex, Cursor, Anti
+- [swarmcns/swarmcns](https://github.com/swarmcns/swarmcns) - SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.
 - [huggingface/funes](https://github.com/huggingface/funes) - Durable, searchable memory of your past agent sessions.
 - [sondt2709/ssh-mcp-py](https://github.com/sondt2709/ssh-mcp-py) - Model Context Protocol tool for Virtual Machine Management over SSH
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
@@ -2226,6 +2226,9 @@
 
 ## others 
 
+- [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript) - A confined JavaScript runtime for programs that call schema-described tools
+- [anomalyco/baku](https://github.com/anomalyco/baku) - Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)
+- [mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit](https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit) - Read-only white-box PowerShell audit for the December 2026 IIS/ASP.NET vulnerabilities CVE-2026-142748 (NemesIIS, RCE) and CVE-2026-105519 (access-restriction bypass). Authorized use only; no exploit 
 - [morajabi/poo](https://github.com/morajabi/poo) - 💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.
 - [anomalyco/deadbolt](https://github.com/anomalyco/deadbolt) - 
 - [Keeper-Security/keeper-agent-kit](https://github.com/Keeper-Security/keeper-agent-kit) - AI Agent skills and plugin marketplace for Keeper Secrets Manager CLI and Commander
