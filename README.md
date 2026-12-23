@@ -145,6 +145,7 @@
 
 ## Go 
 
+- [fleetdm/fleet](https://github.com/fleetdm/fleet) - AI-native device management for every OS
 - [gravitational/teleport](https://github.com/gravitational/teleport) - The easiest, and most secure way to access and protect all of your infrastructure.
 - [openbao/openbao](https://github.com/openbao/openbao) - OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.
 - [mainplane-ai/mainplane](https://github.com/mainplane-ai/mainplane) - Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.
@@ -561,6 +562,7 @@
 
 ## Python 
 
+- [SpecterOps/Blacklight](https://github.com/SpecterOps/Blacklight) - Blacklight is a cross-platform toolkit for mapping, analyzing, and understanding the local AI agent attack surface across Windows, macOS, and Linux.
 - [Gradiated/grad](https://github.com/Gradiated/grad) - Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [swarmcns/swarmcns](https://github.com/swarmcns/swarmcns) - SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.
 - [VitalyMalakanov/mcp-ssh-toolkit-py](https://github.com/VitalyMalakanov/mcp-ssh-toolkit-py) - mcp-ssh-toolkit-py is a powerful MCP server for secure SSH command execution via Model Context Protocol.
@@ -765,7 +767,7 @@
 - [tom-doerr/repo_posts](https://github.com/tom-doerr/repo_posts) - 
 - [The-Vibe-Company/megaparse](https://github.com/The-Vibe-Company/megaparse) - File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx in a format that is ideal for LLMs.
 - [sgl-project/sglang](https://github.com/sgl-project/sglang) - SGLang is a high-performance serving framework for large language models and multimodal models.
-- [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) - See, hear, and interact on your local devices.
+- [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) - See, hear and speak while thinking and acting.
 - [StructuredLabs/preswald](https://github.com/StructuredLabs/preswald) - Preswald is a WASM packager for Python-based interactive data apps: bundle full complex data workflows, particularly visualizations, into single files, runnable completely in-browser, using Pyodide, D
 - [video-db/Director](https://github.com/video-db/Director) - AI video agents framework for next-gen video interactions and workflows.
 - [stacklok/codegate](https://github.com/stacklok/codegate) - CodeGate: Security, Workspaces and Multiplexing for AI Agentic Frameworks
@@ -1311,7 +1313,7 @@
 - [ariane-emory/MUST-have-plugin](https://github.com/ariane-emory/MUST-have-plugin) - A MUST-have plugin for OpenCode performing arbitrary text substitutions in props
 - [antongulin/opencode-skill-creator](https://github.com/antongulin/opencode-skill-creator) - Create, test, and optimize OpenCode skills. Supports OpenCode V2 and V1 ≥ 1.18.29. Adapted from Anthropic's skill-creator.
 - [anomalyco/models.dev](https://github.com/anomalyco/models.dev) - An open-source database of AI models.
-- [proxysoul/Empryo](https://github.com/proxysoul/Empryo) - AI coding harness for desktop, terminal and CI. Maps your repo, edits code by symbol through AST and LSP, then runs your checks. Any model or the plan you already pay for. Get it at https://empryo.com
+- [proxysoul/Empryo](https://github.com/proxysoul/Empryo) - AI coding agent for desktop, terminal and phone. Maps your projects, edits code by name and checks its own work. Mito leads many agents for you. Any model, or the plan you already pay for.
 - [imbue-ai/bouncer](https://github.com/imbue-ai/bouncer) - Heal your social media feeds
 - [MiniMax-AI/cli](https://github.com/MiniMax-AI/cli) - Generate text, images, video, speech, and music by MiniMax.
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Virtual whiteboard for sketching hand-drawn like diagrams
