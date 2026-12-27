@@ -284,6 +284,7 @@
 
 ## JavaScript 
 
+- [jamubc/2ManyTabs-MCP](https://github.com/jamubc/2ManyTabs-MCP) - tab management, for your agent. List, group, close, and deduplicate tabs from your cluttered browser, over MCP.
 - [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!
 - [ibelick/skills](https://github.com/ibelick/skills) - Making things with agents.
 - [badenpiland/omareader](https://github.com/badenpiland/omareader) - Omarchy themes for the web
