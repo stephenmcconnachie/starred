@@ -512,7 +512,7 @@
 - [mlabonne/llm-course](https://github.com/mlabonne/llm-course) - Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
 - [watson/awesome-computer-history](https://github.com/watson/awesome-computer-history) - An Awesome List of computer history videos, documentaries and related folklore
 - [archivematica/Issues](https://github.com/archivematica/Issues) - Issues repository for the Archivematica project
-- [letta-ai/letta](https://github.com/letta-ai/letta) - Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
+- [letta-ai/letta](https://github.com/letta-ai/letta) - Build stateful agents: AI that can learn and self-improve over time.
 - [LvanWissen/starred](https://github.com/LvanWissen/starred) - 
 - [linexjlin/GPTs](https://github.com/linexjlin/GPTs) - leaked prompts of GPTs
 - [1mrat/gpt-stats](https://github.com/1mrat/gpt-stats) - Stats for Custom Chat GPTs not created by OpenAI
@@ -563,10 +563,10 @@
 
 ## Python 
 
+- [s-kris/transfuse](https://github.com/s-kris/transfuse) - A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.
 - [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - Native desktop office suite — Writer, Calc and Slides — written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown and native JSON on a GPU-accelerated UI. Window
 - [SpecterOps/Blacklight](https://github.com/SpecterOps/Blacklight) - Blacklight is a cross-platform toolkit for mapping, analyzing, and understanding the local AI agent attack surface across Windows, macOS, and Linux.
 - [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) - Access your ebook library from anywhere on any device, be it phone, ereader, PC, it does it all. Fully automate and simplify your eBook set up!
-- [Gradiated/grad](https://github.com/Gradiated/grad) - Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [swarmcns/swarmcns](https://github.com/swarmcns/swarmcns) - SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.
 - [VitalyMalakanov/mcp-ssh-toolkit-py](https://github.com/VitalyMalakanov/mcp-ssh-toolkit-py) - mcp-ssh-toolkit-py is a powerful MCP server for secure SSH command execution via Model Context Protocol.
 - [Nightreaver/python-ssh-mcp](https://github.com/Nightreaver/python-ssh-mcp) - A SSH MCP Server using FastMCP. Its builds on a sophisticated tools and permission layer. Including Skills, Docker and Systemctl toolset and runbooks.
@@ -632,7 +632,7 @@
 - [z-lab/dflash](https://github.com/z-lab/dflash) - DFlash: Block Diffusion for Flash Speculative Decoding
 - [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
 - [amanning3390/deepswarm](https://github.com/amanning3390/deepswarm) - 
-- [noonghunna/club-3090](https://github.com/noonghunna/club-3090) - Community recipes for serving LLMs on RTX 3090/4090/5090 CUDA gpus. Multi-engine (vLLM, sglang, llama.cpp and other custom engines) and model-agnostic. Currently shipping Qwen3.8-27B Qwen3.6 35B Gemma
+- [noonghunna/club-3090](https://github.com/noonghunna/club-3090) - Community recipes for serving LLMs on RTX 3090/4090/5090 and other NVIDIA GPUs, 1 to 8 cards. One catalog across vLLM, SGLang, QEngine, Strata, Project Maya, llama.cpp and more, measured the same way.
 - [huggingface/skills](https://github.com/huggingface/skills) - Give your agents the power of the Hugging Face ecosystem
 - [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) - Open-Source Frontier Voice AI
 - [Lagado-AI/structured-cot](https://github.com/Lagado-AI/structured-cot) - Structured Chain-of-Thought
@@ -1098,6 +1098,7 @@
 
 ## Rust 
 
+- [Gradiated/grad](https://github.com/Gradiated/grad) - Open-source post-training stack for developers. Train, evaluate and ship task-specific models.
 - [anomalyco/psychoscript](https://github.com/anomalyco/psychoscript) - A confined JavaScript runtime for programs that call schema-described tools
 - [anomalyco/baku](https://github.com/anomalyco/baku) - Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)
 - [morajabi/poo](https://github.com/morajabi/poo) - 💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.
@@ -1176,7 +1177,6 @@
 
 ## Shell 
 
-- [s-kris/transfuse](https://github.com/s-kris/transfuse) - A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.
 - [Security-Onion-Solutions/securityonion](https://github.com/Security-Onion-Solutions/securityonion) - Security Onion is a free and open platform for threat hunting, enterprise security monitoring, and log management. It includes our own interfaces for alerting, dashboards, hunting, PCAP, detections, a
 - [Keeper-Security/keeper-agent-kit](https://github.com/Keeper-Security/keeper-agent-kit) - AI Agent skills and plugin marketplace for Keeper Secrets Manager CLI and Commander
 - [MadejaJiri/omarchy-mac-xdr](https://github.com/MadejaJiri/omarchy-mac-xdr) - Full dynamic range (XDR brightness and HDR) for Apple Silicon MacBook Pro displays on Omarchy
@@ -1304,7 +1304,7 @@
 - [stablyai/orca](https://github.com/stablyai/orca) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 - [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) - Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.
 - [cortexkit/magic-context](https://github.com/cortexkit/magic-context) - Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit.
-- [mnfst/manifest](https://github.com/mnfst/manifest) - Manifest: open-source LLM gateway for AI agents and apps 🦚
+- [mnfst/manifest](https://github.com/mnfst/manifest) - Open-source LLM gateway 🦚
 - [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) - 
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 - [stevibe/BenchLocal](https://github.com/stevibe/BenchLocal) - Test LLMs on real tasks. Compare models side-by-side.
